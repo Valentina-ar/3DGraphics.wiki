@@ -16,7 +16,7 @@ _Modifiers:_
 _Modifiers:_
 * Subdivision
 * Displace
-![separate](https://user-images.githubusercontent.com/57010352/95686020-0c423480-0c04-11eb-9af7-35193dc75a1d.jpg)
+
 ![cupcake5](https://user-images.githubusercontent.com/57010352/95685352-0b0f0880-0c00-11eb-999b-d9bea8ab9fd4.jpg)
 
 **_Crème:_**
